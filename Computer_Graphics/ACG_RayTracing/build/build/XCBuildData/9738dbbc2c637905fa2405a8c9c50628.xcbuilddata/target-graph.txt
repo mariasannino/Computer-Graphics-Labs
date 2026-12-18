@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'ALL_BUILD' in project 'ACG'
+➜ Explicit dependency on target 'ACG' in project 'ACG'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'ACG'
+Target 'ACG' in project 'ACG'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'ACG'
+Target 'ZERO_CHECK' in project 'ACG' (no dependencies)

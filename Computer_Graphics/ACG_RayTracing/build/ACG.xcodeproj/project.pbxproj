@@ -1,0 +1,936 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		488D8080B3CFE133FD1BE8E6 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 3254AA2ABDAB40438AD6071F /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				41F2C56C029F1D0F6CB5F83D /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				CC24A09B7080497CBF20B40E /* PBXTargetDependency */,
+				0A6D7467C84B4E7B9CF446FC /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+		D8B724E701088274C8D78B73 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = D99D6918CC194C5986DA22E5 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				B685B54394F59189A04960F4 /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		00FDEB8ABF374A3BAB7B94BE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.h */ = {isa = PBXBuildFile; fileRef = E84E75DDFD5E48DBBF5E2696 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.h */; };
+		058B8CFC918F4B6EAA2CF52D /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.cpp */ = {isa = PBXBuildFile; fileRef = 80AF54A42B6D4F3A9C0E2815 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.cpp */; };
+		08949D591FF14C6ABA175ABD /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.h */ = {isa = PBXBuildFile; fileRef = 92E0FB06CCCD4571B27DD581 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.h */; };
+		0AA7826836FE45DAAE4926F4 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.cpp */ = {isa = PBXBuildFile; fileRef = 22699A31416C4CF2A25D00D5 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.cpp */; };
+		0D51E834C5964C5FAF121CB6 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/main.cpp */ = {isa = PBXBuildFile; fileRef = 0EB1C08C54EC4A28A136578E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/main.cpp */; };
+		0EE5A3AE4C2F401B8E3D72C2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.cpp */ = {isa = PBXBuildFile; fileRef = 33F320D4EB4A498B834A007B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.cpp */; };
+		174E3F750FFD41E0B390F7E7 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.cpp */ = {isa = PBXBuildFile; fileRef = 908DB960369F4F4B9F10D821 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.cpp */; };
+		1930691A28B54766A26B9059 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.cpp */ = {isa = PBXBuildFile; fileRef = E267BCEEEEE54D919013F202 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.cpp */; };
+		2365B8EA7DD14248B2E5B25E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.cpp */ = {isa = PBXBuildFile; fileRef = 5C6E461E08944FE38E0CCE2C /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.cpp */; };
+		2CBD72FC6DC84B96B7565DD4 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.cpp */ = {isa = PBXBuildFile; fileRef = DB735CE004A242E09AB0CC31 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.cpp */; };
+		341C677E5F7F42B992516AF3 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/tinyexr.h */ = {isa = PBXBuildFile; fileRef = 0F13A3E7A4614DEE975A6B8A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/tinyexr.h */; };
+		3D1EC6546AB040EB940D8369 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.cpp */ = {isa = PBXBuildFile; fileRef = E388D22941994A0DB9B6AD2B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.cpp */; };
+		423A2A64731641ECABDF37AA /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.cpp */ = {isa = PBXBuildFile; fileRef = 9EE2240B3A214E84A6D5EDC8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.cpp */; };
+		49143A42C76E428383480ECF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.h */ = {isa = PBXBuildFile; fileRef = 71A925752ABF4246BFB9C184 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.h */; };
+		4E0D513CC8624509A5147B0C /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.h */ = {isa = PBXBuildFile; fileRef = E3B352EACFBB41918667E5EB /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.h */; };
+		509F00AD73364FE1849A1513 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.cpp */ = {isa = PBXBuildFile; fileRef = 9D8CB18249714E898F8880A2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.cpp */; };
+		516C7DF4A46F4EEAB4F6B7CF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = BAC5CB7E8A1E4808BF868282 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/CMakeLists.txt */; };
+		519D7F1D0CA04CA98A60F63D /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.cpp */ = {isa = PBXBuildFile; fileRef = 06D20E88EA3446E9AC29B3D1 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.cpp */; };
+		63776FEB7A5A4A5A95B222AF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.h */ = {isa = PBXBuildFile; fileRef = 78F1E765499D405CB1D8A288 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.h */; };
+		677D98C1C9CC471B8BB5DB91 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.h */ = {isa = PBXBuildFile; fileRef = AA247C6E5D6E4426B91188AF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.h */; };
+		67C69D18F4CC439E83189BE6 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.h */ = {isa = PBXBuildFile; fileRef = F9D11004EA53461E94CDD395 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.h */; };
+		6C68584951F2442187EAC432 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.cpp */ = {isa = PBXBuildFile; fileRef = 658B20B61C6B4E6FB6B5656E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.cpp */; };
+		708ABF386ADD486BB02EC10E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.h */ = {isa = PBXBuildFile; fileRef = 89EC3C9CC5734B1296B51C6B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.h */; };
+		779CFE80E9C94FBC95CDB12D /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.h */ = {isa = PBXBuildFile; fileRef = AB6CC948BC4940078C98D871 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.h */; };
+		81DEE7FFECF4446C88D1C7F2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.h */ = {isa = PBXBuildFile; fileRef = 32DCAD2AF8A648D4A90E9AFE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.h */; };
+		84580A8FBEBD4254B90EB5B2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/lightsource.h */ = {isa = PBXBuildFile; fileRef = F392C6AE313141038768D0D8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/lightsource.h */; };
+		84D204AB77F94E34A35470E8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.h */ = {isa = PBXBuildFile; fileRef = 6881CC994B964E629BF0D40A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.h */; };
+		87FBA1FA8D6942879485C2F8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.cpp */ = {isa = PBXBuildFile; fileRef = EF65633D3E3B4624A2D08E18 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.cpp */; };
+		8B7C4107DAC2421AA065FEA6 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.h */ = {isa = PBXBuildFile; fileRef = CDD79A8E4E3C466EB1B1EC5B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.h */; };
+		8EBF57259C324D639A15B623 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.cpp */ = {isa = PBXBuildFile; fileRef = 0408602362A046A7ACAC4234 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.cpp */; };
+		8EFE6BB08FBE474F824593BD /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.cpp */ = {isa = PBXBuildFile; fileRef = E0D3EF2C0CDE404BA22622CC /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.cpp */; };
+		8FA39E2BC1F24F8CA4B01AE9 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.cpp */ = {isa = PBXBuildFile; fileRef = D021F640767A41CDBACE6656 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.cpp */; };
+		90DC7CFC357E4A8A9F4EC0E0 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.h */ = {isa = PBXBuildFile; fileRef = 000DA96D71CB4138B455D33F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.h */; };
+		98BEEC6D942746DAB6365A5D /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.cpp */ = {isa = PBXBuildFile; fileRef = 6C2ECCA940994899A2C1F7AE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.cpp */; };
+		99FED4B1C7D1491BA25A755F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.h */ = {isa = PBXBuildFile; fileRef = 170A3EA8835343E79C8B15FF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.h */; };
+		9C7A978E6CD04C4E93E18737 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.cpp */ = {isa = PBXBuildFile; fileRef = B4098BDA9CC84FFA81A70BF1 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.cpp */; };
+		A49821FC0382468A90ACA5FB /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.h */ = {isa = PBXBuildFile; fileRef = 9A0C49FF13AB4BDAAA9A1112 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.h */; };
+		B1C3350F42804B71AAA73B34 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.h */ = {isa = PBXBuildFile; fileRef = 594BD331459E4E07AF3C7064 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.h */; };
+		BCAC67227AE54E42A66E7331 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.h */ = {isa = PBXBuildFile; fileRef = 5B53E5D2077A4C53BF14784C /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.h */; };
+		C00FDCF1BB4343D8BCC73DB5 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.cpp */ = {isa = PBXBuildFile; fileRef = 30356B062A894E6CAFF4BDCE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.cpp */; };
+		CC09F654C0E0433DBF4E2B8F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.cpp */ = {isa = PBXBuildFile; fileRef = 47859AE6DFB34649B5C1D58F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.cpp */; };
+		CE82370916174EB3B7A24863 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.h */ = {isa = PBXBuildFile; fileRef = 30C0A1B590EE46149803713A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.h */; };
+		D38DEC8A80ED43FC9553FA1F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.h */ = {isa = PBXBuildFile; fileRef = AC140640C0854987ADD199A5 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.h */; };
+		D52BD8BB3CCD4B24996C376A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.h */ = {isa = PBXBuildFile; fileRef = 999D5F2408EE4419BD7F8B24 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.h */; };
+		D71D786BBDE748BEB482F7AF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.cpp */ = {isa = PBXBuildFile; fileRef = A6423EFF44F1488C96B93D04 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.cpp */; };
+		D7B1318ED3074A9EB0F20F79 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.h */ = {isa = PBXBuildFile; fileRef = 49AD80853FE442F8AF57A538 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.h */; };
+		DB204BF156B54AE681CFFEE4 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.h */ = {isa = PBXBuildFile; fileRef = DB47822492A94E1B8892248E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.h */; };
+		E07F55E66053471286776FB4 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.h */ = {isa = PBXBuildFile; fileRef = 2AFFCCBE0A1D4E43ABA2F050 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.h */; };
+		E6BD9B89FC9345AEBC2C0029 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.cpp */ = {isa = PBXBuildFile; fileRef = 0DF49ED5A4B9429ABAE76534 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.cpp */; };
+		E70A324A737D4740B45A1D68 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/pointlightsource.h */ = {isa = PBXBuildFile; fileRef = 8C2E6C627E2B4F5994B5E2AB /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/pointlightsource.h */; };
+		E9EEFF00ADEE4848B30B47FD /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.h */ = {isa = PBXBuildFile; fileRef = 773EBB84A47D401C8D543A12 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.h */; };
+		F2145DF5A519401BB138609E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.cpp */ = {isa = PBXBuildFile; fileRef = 29770A4161414932A3BB9F63 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.cpp */; };
+		F257396F2FCA4802BC25C929 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.cpp */ = {isa = PBXBuildFile; fileRef = 7CFF1405694D419B8E03BD3E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.cpp */; };
+		F2BD3E0BB0894B44B8049392 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.h */ = {isa = PBXBuildFile; fileRef = 110275FD1C314BF29088C3AD /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.h */; };
+		F67D113A5F894C35BCE28E3A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.cpp */ = {isa = PBXBuildFile; fileRef = 72F9776DA1194DC6B5B00C49 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.cpp */; };
+		F909BD7BC5604456A68EC152 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.h */ = {isa = PBXBuildFile; fileRef = 24EAE57D9C954A6D924D18A2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.h */; };
+		F9551C25FD2440209E25F1A0 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.cpp */ = {isa = PBXBuildFile; fileRef = 7B2F64E418B84603A43DEFD0 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		4A3B4F19834047DC81A813F4 /* RelWithDebInfo */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = RelWithDebInfo;
+		};
+		4BB38EDAC9CB4CF281A05906 /* MinSizeRel */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = MinSizeRel;
+		};
+		8D0F006EC3ED4238A8D1940C /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		9F634A12EF2C443C95B9474B /* Release */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Release;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		0F61570043D7445AB1988B47 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05BDFA194B9241C2A088C549 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8B724E701088274C8D78B73;
+			remoteInfo = ZERO_CHECK;
+		};
+		3C8ADD9864BF48998AF12C56 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05BDFA194B9241C2A088C549 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C3F245FCA68C6460A9ABD5F0;
+			remoteInfo = ACG;
+		};
+		B8E43FDFE0CF472087A46DE6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05BDFA194B9241C2A088C549 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D8B724E701088274C8D78B73;
+			remoteInfo = ZERO_CHECK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		000DA96D71CB4138B455D33F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = square.h; path = src/shapes/square.h; sourceTree = SOURCE_ROOT; };
+		0408602362A046A7ACAC4234 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = emissive.cpp; path = src/materials/emissive.cpp; sourceTree = SOURCE_ROOT; };
+		06D20E88EA3446E9AC29B3D1 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = scene.cpp; path = src/core/scene.cpp; sourceTree = SOURCE_ROOT; };
+		0DF49ED5A4B9429ABAE76534 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = utils.cpp; path = src/core/utils.cpp; sourceTree = SOURCE_ROOT; };
+		0EB1C08C54EC4A28A136578E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/main.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = main.cpp; path = src/main.cpp; sourceTree = SOURCE_ROOT; };
+		0F13A3E7A4614DEE975A6B8A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/tinyexr.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = tinyexr.h; path = src/core/tinyexr.h; sourceTree = SOURCE_ROOT; };
+		110275FD1C314BF29088C3AD /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = perspective.h; path = src/cameras/perspective.h; sourceTree = SOURCE_ROOT; };
+		170A3EA8835343E79C8B15FF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = whittedshader.h; path = src/shaders/whittedshader.h; sourceTree = SOURCE_ROOT; };
+		22699A31416C4CF2A25D00D5 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = square.cpp; path = src/shapes/square.cpp; sourceTree = SOURCE_ROOT; };
+		24EAE57D9C954A6D924D18A2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = eqsolver.h; path = src/core/eqsolver.h; sourceTree = SOURCE_ROOT; };
+		29770A4161414932A3BB9F63 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = camera.cpp; path = src/cameras/camera.cpp; sourceTree = SOURCE_ROOT; };
+		2AFFCCBE0A1D4E43ABA2F050 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = arealightsource.h; path = src/lightsources/arealightsource.h; sourceTree = SOURCE_ROOT; };
+		30356B062A894E6CAFF4BDCE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = vector3d.cpp; path = src/core/vector3d.cpp; sourceTree = SOURCE_ROOT; };
+		30C0A1B590EE46149803713A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = scene.h; path = src/core/scene.h; sourceTree = SOURCE_ROOT; };
+		32DCAD2AF8A648D4A90E9AFE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = hemisphericalsampler.h; path = src/core/hemisphericalsampler.h; sourceTree = SOURCE_ROOT; };
+		33F320D4EB4A498B834A007B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = infiniteplan.cpp; path = src/shapes/infiniteplan.cpp; sourceTree = SOURCE_ROOT; };
+		47859AE6DFB34649B5C1D58F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = hemisphericalsampler.cpp; path = src/core/hemisphericalsampler.cpp; sourceTree = SOURCE_ROOT; };
+		49AD80853FE442F8AF57A538 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = infiniteplan.h; path = src/shapes/infiniteplan.h; sourceTree = SOURCE_ROOT; };
+		594BD331459E4E07AF3C7064 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = shape.h; path = src/shapes/shape.h; sourceTree = SOURCE_ROOT; };
+		59D9B132A9F64BF89E750D08 /* ACG */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = ACG; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B53E5D2077A4C53BF14784C /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = depthshader.h; path = src/shaders/depthshader.h; sourceTree = SOURCE_ROOT; };
+		5C6E461E08944FE38E0CCE2C /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = depthshader.cpp; path = src/shaders/depthshader.cpp; sourceTree = SOURCE_ROOT; };
+		658B20B61C6B4E6FB6B5656E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = shape.cpp; path = src/shapes/shape.cpp; sourceTree = SOURCE_ROOT; };
+		6881CC994B964E629BF0D40A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = matrix4x4.h; path = src/core/matrix4x4.h; sourceTree = SOURCE_ROOT; };
+		6C2ECCA940994899A2C1F7AE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = phong.cpp; path = src/materials/phong.cpp; sourceTree = SOURCE_ROOT; };
+		71687F4D42294D36BF880492 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		71A925752ABF4246BFB9C184 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = ortographic.h; path = src/cameras/ortographic.h; sourceTree = SOURCE_ROOT; };
+		72F9776DA1194DC6B5B00C49 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = film.cpp; path = src/core/film.cpp; sourceTree = SOURCE_ROOT; };
+		773EBB84A47D401C8D543A12 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = intersection.h; path = src/core/intersection.h; sourceTree = SOURCE_ROOT; };
+		78F1E765499D405CB1D8A288 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = shader.h; path = src/shaders/shader.h; sourceTree = SOURCE_ROOT; };
+		7B2F64E418B84603A43DEFD0 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = intersectionshader.cpp; path = src/shaders/intersectionshader.cpp; sourceTree = SOURCE_ROOT; };
+		7CFF1405694D419B8E03BD3E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = shader.cpp; path = src/shaders/shader.cpp; sourceTree = SOURCE_ROOT; };
+		80AF54A42B6D4F3A9C0E2815 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = perspective.cpp; path = src/cameras/perspective.cpp; sourceTree = SOURCE_ROOT; };
+		89EC3C9CC5734B1296B51C6B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = intersectionshader.h; path = src/shaders/intersectionshader.h; sourceTree = SOURCE_ROOT; };
+		8C2E6C627E2B4F5994B5E2AB /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/pointlightsource.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = pointlightsource.h; path = src/lightsources/pointlightsource.h; sourceTree = SOURCE_ROOT; };
+		908DB960369F4F4B9F10D821 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = sphere.cpp; path = src/shapes/sphere.cpp; sourceTree = SOURCE_ROOT; };
+		92E0FB06CCCD4571B27DD581 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = ray.h; path = src/core/ray.h; sourceTree = SOURCE_ROOT; };
+		999D5F2408EE4419BD7F8B24 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = utils.h; path = src/core/utils.h; sourceTree = SOURCE_ROOT; };
+		9A0C49FF13AB4BDAAA9A1112 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = bitmap.h; path = src/core/bitmap.h; sourceTree = SOURCE_ROOT; };
+		9D8CB18249714E898F8880A2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = intersection.cpp; path = src/core/intersection.cpp; sourceTree = SOURCE_ROOT; };
+		9EE2240B3A214E84A6D5EDC8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = arealightsource.cpp; path = src/lightsources/arealightsource.cpp; sourceTree = SOURCE_ROOT; };
+		A6423EFF44F1488C96B93D04 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = whittedshader.cpp; path = src/shaders/whittedshader.cpp; sourceTree = SOURCE_ROOT; };
+		AA247C6E5D6E4426B91188AF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = phong.h; path = src/materials/phong.h; sourceTree = SOURCE_ROOT; };
+		AB6CC948BC4940078C98D871 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = sphere.h; path = src/shapes/sphere.h; sourceTree = SOURCE_ROOT; };
+		AC140640C0854987ADD199A5 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = normalshader.h; path = src/shaders/normalshader.h; sourceTree = SOURCE_ROOT; };
+		B4098BDA9CC84FFA81A70BF1 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = matrix4x4.cpp; path = src/core/matrix4x4.cpp; sourceTree = SOURCE_ROOT; };
+		BAC5CB7E8A1E4808BF868282 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		CDD79A8E4E3C466EB1B1EC5B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = camera.h; path = src/cameras/camera.h; sourceTree = SOURCE_ROOT; };
+		D021F640767A41CDBACE6656 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = ortographic.cpp; path = src/cameras/ortographic.cpp; sourceTree = SOURCE_ROOT; };
+		DB47822492A94E1B8892248E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = film.h; path = src/core/film.h; sourceTree = SOURCE_ROOT; };
+		DB735CE004A242E09AB0CC31 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = normalshader.cpp; path = src/shaders/normalshader.cpp; sourceTree = SOURCE_ROOT; };
+		E0D3EF2C0CDE404BA22622CC /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = ray.cpp; path = src/core/ray.cpp; sourceTree = SOURCE_ROOT; };
+		E267BCEEEEE54D919013F202 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = bitmap.cpp; path = src/core/bitmap.cpp; sourceTree = SOURCE_ROOT; };
+		E388D22941994A0DB9B6AD2B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = material.cpp; path = src/materials/material.cpp; sourceTree = SOURCE_ROOT; };
+		E3B352EACFBB41918667E5EB /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = vector3d.h; path = src/core/vector3d.h; sourceTree = SOURCE_ROOT; };
+		E84E75DDFD5E48DBBF5E2696 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = emissive.h; path = src/materials/emissive.h; sourceTree = SOURCE_ROOT; };
+		EF65633D3E3B4624A2D08E18 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = eqsolver.cpp; path = src/core/eqsolver.cpp; sourceTree = SOURCE_ROOT; };
+		F392C6AE313141038768D0D8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/lightsource.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = lightsource.h; path = src/lightsources/lightsource.h; sourceTree = SOURCE_ROOT; };
+		F9D11004EA53461E94CDD395 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; name = material.h; path = src/materials/material.h; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E2095058934F4DE6BA86E4B2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0F13505E0CF546D480C86883 /* Header Files */ = {
+			isa = PBXGroup;
+			children = (
+				CDD79A8E4E3C466EB1B1EC5B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.h */,
+				71A925752ABF4246BFB9C184 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.h */,
+				110275FD1C314BF29088C3AD /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.h */,
+				9A0C49FF13AB4BDAAA9A1112 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.h */,
+				24EAE57D9C954A6D924D18A2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.h */,
+				DB47822492A94E1B8892248E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.h */,
+				32DCAD2AF8A648D4A90E9AFE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.h */,
+				773EBB84A47D401C8D543A12 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.h */,
+				6881CC994B964E629BF0D40A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.h */,
+				92E0FB06CCCD4571B27DD581 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.h */,
+				30C0A1B590EE46149803713A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.h */,
+				0F13A3E7A4614DEE975A6B8A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/tinyexr.h */,
+				999D5F2408EE4419BD7F8B24 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.h */,
+				E3B352EACFBB41918667E5EB /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.h */,
+				2AFFCCBE0A1D4E43ABA2F050 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.h */,
+				F392C6AE313141038768D0D8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/lightsource.h */,
+				8C2E6C627E2B4F5994B5E2AB /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/pointlightsource.h */,
+				E84E75DDFD5E48DBBF5E2696 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.h */,
+				F9D11004EA53461E94CDD395 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.h */,
+				AA247C6E5D6E4426B91188AF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.h */,
+				5B53E5D2077A4C53BF14784C /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.h */,
+				89EC3C9CC5734B1296B51C6B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.h */,
+				AC140640C0854987ADD199A5 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.h */,
+				78F1E765499D405CB1D8A288 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.h */,
+				170A3EA8835343E79C8B15FF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.h */,
+				49AD80853FE442F8AF57A538 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.h */,
+				594BD331459E4E07AF3C7064 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.h */,
+				AB6CC948BC4940078C98D871 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.h */,
+				000DA96D71CB4138B455D33F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.h */,
+			);
+			name = "Header Files";
+			sourceTree = "<group>";
+		};
+		33FFF2E9163C48F3B6057C76 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		39217AD42E7241A0BD4D21AD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		83874ED8705E4B6AA4F31286 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		899E4B9501774E1299CDD6EA /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				29770A4161414932A3BB9F63 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.cpp */,
+				D021F640767A41CDBACE6656 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.cpp */,
+				80AF54A42B6D4F3A9C0E2815 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.cpp */,
+				E267BCEEEEE54D919013F202 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.cpp */,
+				EF65633D3E3B4624A2D08E18 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.cpp */,
+				72F9776DA1194DC6B5B00C49 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.cpp */,
+				47859AE6DFB34649B5C1D58F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.cpp */,
+				9D8CB18249714E898F8880A2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.cpp */,
+				B4098BDA9CC84FFA81A70BF1 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.cpp */,
+				E0D3EF2C0CDE404BA22622CC /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.cpp */,
+				06D20E88EA3446E9AC29B3D1 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.cpp */,
+				0DF49ED5A4B9429ABAE76534 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.cpp */,
+				30356B062A894E6CAFF4BDCE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.cpp */,
+				9EE2240B3A214E84A6D5EDC8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.cpp */,
+				0EB1C08C54EC4A28A136578E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/main.cpp */,
+				0408602362A046A7ACAC4234 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.cpp */,
+				E388D22941994A0DB9B6AD2B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.cpp */,
+				6C2ECCA940994899A2C1F7AE /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.cpp */,
+				5C6E461E08944FE38E0CCE2C /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.cpp */,
+				7B2F64E418B84603A43DEFD0 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.cpp */,
+				DB735CE004A242E09AB0CC31 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.cpp */,
+				7CFF1405694D419B8E03BD3E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.cpp */,
+				A6423EFF44F1488C96B93D04 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.cpp */,
+				33F320D4EB4A498B834A007B /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.cpp */,
+				658B20B61C6B4E6FB6B5656E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.cpp */,
+				908DB960369F4F4B9F10D821 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.cpp */,
+				22699A31416C4CF2A25D00D5 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		C79EA1FCACBD47289B23B419 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				59D9B132A9F64BF89E750D08 /* ACG */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E12046652C8D482D97F6CBC0 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				83874ED8705E4B6AA4F31286 /* CMake Rules */,
+				71687F4D42294D36BF880492 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		E12485C0A60947CA94BEB457 = {
+			isa = PBXGroup;
+			children = (
+				E2B24BCCF85F489CAD129648 /* ACG */,
+				E12046652C8D482D97F6CBC0 /* ALL_BUILD */,
+				C79EA1FCACBD47289B23B419 /* Products */,
+				33FFF2E9163C48F3B6057C76 /* Frameworks */,
+				39217AD42E7241A0BD4D21AD /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		E2B24BCCF85F489CAD129648 /* ACG */ = {
+			isa = PBXGroup;
+			children = (
+				899E4B9501774E1299CDD6EA /* Source Files */,
+				0F13505E0CF546D480C86883 /* Header Files */,
+				BAC5CB7E8A1E4808BF868282 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/CMakeLists.txt */,
+			);
+			name = ACG;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C3F245FCA68C6460A9ABD5F0 /* ACG */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A88848E872FE4018A1E7BD48 /* Build configuration list for PBXNativeTarget "ACG" */;
+			buildPhases = (
+				491CBBAAC4F84C0293F71B5C /* Sources */,
+				E2095058934F4DE6BA86E4B2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF5398D7979C46948473D2A7 /* PBXTargetDependency */,
+			);
+			name = ACG;
+			productName = ACG;
+			productReference = 59D9B132A9F64BF89E750D08 /* ACG */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		05BDFA194B9241C2A088C549 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = E9BB575ABA0B474B9C9EF986 /* Build configuration list for PBXProject "ACG" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				8D0F006EC3ED4238A8D1940C /* Debug */,
+				9F634A12EF2C443C95B9474B /* Release */,
+				4BB38EDAC9CB4CF281A05906 /* MinSizeRel */,
+				4A3B4F19834047DC81A813F4 /* RelWithDebInfo */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = E12485C0A60947CA94BEB457;
+			projectDirPath = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing;
+			projectRoot = "";
+			targets = (
+				488D8080B3CFE133FD1BE8E6 /* ALL_BUILD */,
+				C3F245FCA68C6460A9ABD5F0 /* ACG */,
+				D8B724E701088274C8D78B73 /* ZERO_CHECK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		41F2C56C029F1D0F6CB5F83D /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/CMakeFiles/ALL_BUILD			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		B685B54394F59189A04960F4 /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/CMakeFiles/ZERO_CHECK			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build
+  make -f /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build
+  make -f /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build
+  make -f /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build
+  make -f /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		491CBBAAC4F84C0293F71B5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2145DF5A519401BB138609E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.cpp */,
+				8FA39E2BC1F24F8CA4B01AE9 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.cpp */,
+				058B8CFC918F4B6EAA2CF52D /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.cpp */,
+				1930691A28B54766A26B9059 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.cpp */,
+				87FBA1FA8D6942879485C2F8 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.cpp */,
+				F67D113A5F894C35BCE28E3A /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.cpp */,
+				CC09F654C0E0433DBF4E2B8F /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.cpp */,
+				509F00AD73364FE1849A1513 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.cpp */,
+				9C7A978E6CD04C4E93E18737 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.cpp */,
+				8EFE6BB08FBE474F824593BD /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.cpp */,
+				519D7F1D0CA04CA98A60F63D /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.cpp */,
+				E6BD9B89FC9345AEBC2C0029 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.cpp */,
+				C00FDCF1BB4343D8BCC73DB5 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.cpp */,
+				423A2A64731641ECABDF37AA /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.cpp */,
+				0D51E834C5964C5FAF121CB6 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/main.cpp */,
+				8EBF57259C324D639A15B623 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.cpp */,
+				3D1EC6546AB040EB940D8369 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.cpp */,
+				98BEEC6D942746DAB6365A5D /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.cpp */,
+				2365B8EA7DD14248B2E5B25E /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.cpp */,
+				F9551C25FD2440209E25F1A0 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.cpp */,
+				2CBD72FC6DC84B96B7565DD4 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.cpp */,
+				F257396F2FCA4802BC25C929 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.cpp */,
+				D71D786BBDE748BEB482F7AF /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.cpp */,
+				0EE5A3AE4C2F401B8E3D72C2 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.cpp */,
+				6C68584951F2442187EAC432 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.cpp */,
+				174E3F750FFD41E0B390F7E7 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.cpp */,
+				0AA7826836FE45DAAE4926F4 /* /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0A6D7467C84B4E7B9CF446FC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C3F245FCA68C6460A9ABD5F0 /* ACG */;
+			targetProxy = 3C8ADD9864BF48998AF12C56 /* PBXContainerItemProxy */;
+		};
+		AF5398D7979C46948473D2A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D8B724E701088274C8D78B73 /* ZERO_CHECK */;
+			targetProxy = B8E43FDFE0CF472087A46DE6 /* PBXContainerItemProxy */;
+		};
+		CC24A09B7080497CBF20B40E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D8B724E701088274C8D78B73 /* ZERO_CHECK */;
+			targetProxy = 0F61570043D7445AB1988B47 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0E73305B87EF49DF9707C47A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/Release;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG '-std=gnu++20' ";
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ACG;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/build/ACG.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		19B698C249DC4F6C9681978F /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/build;
+			};
+			name = MinSizeRel;
+		};
+		36A2858C57CF45F980FF09EF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/build;
+			};
+			name = Release;
+		};
+		451F8A5BE8A7478AAA830C7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/Debug;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "   '-std=gnu++20' ";
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ACG;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/build/ACG.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		5019012E442D40B880410F95 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		60F87577491C4012B4134927 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		67755E4D77894A57B1B30074 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		6EC1786AE6E04F128C1DAB21 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/build;
+			};
+			name = RelWithDebInfo;
+		};
+		817A03BD2C9E4E21A48C064A /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/RelWithDebInfo;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "       -DNDEBUG '-std=gnu++20' ";
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ACG;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/build/ACG.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		870750FCA7844849886F99A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		9F6065EE5BEB4051BEF344F0 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		A17335F39EFB4A3598F084F0 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/MinSizeRel;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "    -DNDEBUG '-std=gnu++20' ";
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ACG;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/build/ACG.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		BAE90F904D504436BCD0F080 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		D7C32A79B0A14F999F13FF80 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SYMROOT = /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build/build;
+			};
+			name = Debug;
+		};
+		ED6DA79DBFC74366BCAE7AF7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		FC6E80680861478A8EB49C56 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3254AA2ABDAB40438AD6071F /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BAE90F904D504436BCD0F080 /* Debug */,
+				870750FCA7844849886F99A0 /* Release */,
+				5019012E442D40B880410F95 /* MinSizeRel */,
+				67755E4D77894A57B1B30074 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A88848E872FE4018A1E7BD48 /* Build configuration list for PBXNativeTarget "ACG" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				451F8A5BE8A7478AAA830C7B /* Debug */,
+				0E73305B87EF49DF9707C47A /* Release */,
+				A17335F39EFB4A3598F084F0 /* MinSizeRel */,
+				817A03BD2C9E4E21A48C064A /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D99D6918CC194C5986DA22E5 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60F87577491C4012B4134927 /* Debug */,
+				ED6DA79DBFC74366BCAE7AF7 /* Release */,
+				9F6065EE5BEB4051BEF344F0 /* MinSizeRel */,
+				FC6E80680861478A8EB49C56 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E9BB575ABA0B474B9C9EF986 /* Build configuration list for PBXProject "ACG" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7C32A79B0A14F999F13FF80 /* Debug */,
+				36A2858C57CF45F980FF09EF /* Release */,
+				19B698C249DC4F6C9681978F /* MinSizeRel */,
+				6EC1786AE6E04F128C1DAB21 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 05BDFA194B9241C2A088C549 /* Project object */;
+}

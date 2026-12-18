@@ -1,0 +1,22 @@
+dependencies: \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.cpp \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../core/ray.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../core/vector3d.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/pointlightsource.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../core/vector3d.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/lightsource.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/arealightsource.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/square.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/shape.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/../core/matrix4x4.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/../core/vector3d.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/../core/ray.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/../materials/material.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/../materials/../core/vector3d.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/../core/intersection.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../lightsources/../shapes/../core/eqsolver.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../shapes/shape.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../core/utils.h \
+  /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/../core/../shapes/shape.h

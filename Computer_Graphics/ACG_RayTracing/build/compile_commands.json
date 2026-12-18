@@ -1,0 +1,200 @@
+[
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/main.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/main.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/main.cpp",
+  "output": "CMakeFiles/ACG.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/cameras/camera.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/camera.cpp",
+  "output": "CMakeFiles/ACG.dir/src/cameras/camera.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/cameras/ortographic.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/ortographic.cpp",
+  "output": "CMakeFiles/ACG.dir/src/cameras/ortographic.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/cameras/perspective.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/cameras/perspective.cpp",
+  "output": "CMakeFiles/ACG.dir/src/cameras/perspective.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/bitmap.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/bitmap.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/bitmap.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/eqsolver.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/eqsolver.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/eqsolver.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/film.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/film.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/film.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/hemisphericalsampler.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/hemisphericalsampler.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/hemisphericalsampler.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/intersection.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/intersection.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/intersection.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/matrix4x4.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/matrix4x4.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/matrix4x4.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/ray.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/ray.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/ray.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/scene.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/scene.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/scene.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/utils.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/utils.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/utils.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/core/vector3d.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/core/vector3d.cpp",
+  "output": "CMakeFiles/ACG.dir/src/core/vector3d.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/lightsources/arealightsource.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/lightsources/arealightsource.cpp",
+  "output": "CMakeFiles/ACG.dir/src/lightsources/arealightsource.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/materials/emissive.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/emissive.cpp",
+  "output": "CMakeFiles/ACG.dir/src/materials/emissive.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/materials/material.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/material.cpp",
+  "output": "CMakeFiles/ACG.dir/src/materials/material.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/materials/mirror.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/mirror.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/mirror.cpp",
+  "output": "CMakeFiles/ACG.dir/src/materials/mirror.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/materials/phong.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/phong.cpp",
+  "output": "CMakeFiles/ACG.dir/src/materials/phong.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/materials/transmissive.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/transmissive.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/materials/transmissive.cpp",
+  "output": "CMakeFiles/ACG.dir/src/materials/transmissive.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/areadirectilluminationshader.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/areadirectilluminationshader.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/areadirectilluminationshader.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/areadirectilluminationshader.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/depthshader.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/depthshader.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/depthshader.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/hemisphericaldirectilluminationshader.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/hemisphericaldirectilluminationshader.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/hemisphericaldirectilluminationshader.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/hemisphericaldirectilluminationshader.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/intersectionshader.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/intersectionshader.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/intersectionshader.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/nexteventestimationshadear.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/nexteventestimationshadear.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/nexteventestimationshadear.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/nexteventestimationshadear.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/normalshader.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/normalshader.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/normalshader.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/purepathtracingshader.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/purepathtracingshader.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/purepathtracingshader.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/purepathtracingshader.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/shader.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/shader.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/shader.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shaders/whittedshader.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shaders/whittedshader.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shaders/whittedshader.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shapes/infiniteplan.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/infiniteplan.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shapes/infiniteplan.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shapes/shape.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/shape.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shapes/shape.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shapes/sphere.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/sphere.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shapes/sphere.cpp.o"
+},
+{
+  "directory": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/build",
+  "command": "/usr/bin/clang++  -I/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src -g -std=gnu++20 -arch arm64 -o CMakeFiles/ACG.dir/src/shapes/square.cpp.o -c /Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.cpp",
+  "file": "/Users/mariasanninomezquita/Desktop/Curs_25_26/Computer_Graphics/ACG_RayTracing/src/shapes/square.cpp",
+  "output": "CMakeFiles/ACG.dir/src/shapes/square.cpp.o"
+}
+]
